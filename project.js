@@ -1,5 +1,13 @@
 const projects = [
   {
+    name: 'Rent Ease ',
+    description:
+      'Rent Ease is a cloud-based property management SaaS platform designed to simplify rental operations for property owners, managers, and staff. It provides property and apartment management, tenant records, lease tracking, rental amount monitoring, occupancy status management, and notification handling. With secure session-based authentication and a centralized dashboard, Rent Ease helps property managers streamline daily operations, organize rental information, and manage multiple properties efficiently.',
+    tags: ['Html', 'Css', 'Javascript', 'React', 'Nodejs', 'Expressjs', 'MongoDb', 'Mongoose', 'Express Session', 'Vercel', 'Render'],
+    imgUrl: './images/Rent Ease Portal - Google Chrome 12_1_2026 12_48_50 PM.png',
+    url: 'https://rent-ease-saas-two.vercel.app'
+  },
+  {
     name: 'Linko.ng',
     description:
       'Linko.ng is a vendor commerce platform that enables businesses to create online storefronts, showcase products, and receive orders directly through WhatsApp. It provides shareable store links, product management, vendor analytics, and a mobile-first shopping experience without the complexity of traditional e-commerce checkout.',
@@ -72,5 +80,5 @@ const projects = [
     imgUrl: './images/ngieriaportal.jpg',
     url: 'https://nigeriabusinessportal.vercel.app/'
   }
-  
+
 ]
